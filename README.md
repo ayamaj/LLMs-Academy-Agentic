@@ -14,7 +14,7 @@ Mini-projet du module *Prompt Engineering & Agentic IA*, 5ème année Génie Inf
 Prérequis : Python 3 (projet testé avec la version 3.13) et une connexion Internet.
 
 ```bash
-git clone LIEN_DU_DEPOT
+git clone https://github.com/ayamaj/LLMs-Academy-Agentic.git
 cd LLMs-Academy-Agentic
 python -m venv venv
 venv\Scripts\activate          # Windows (Linux et Mac : source venv/bin/activate)
