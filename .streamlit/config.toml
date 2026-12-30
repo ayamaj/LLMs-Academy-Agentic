@@ -1,0 +1,19 @@
+# Couleurs de l'interface : bordeaux, rose et beige
+[theme]
+base = "light"
+primaryColor = "#6A0512"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F2EA"
+textColor = "#5A0A14"
+linkColor = "#A3223A"
+borderColor = "#D9C6C8"
+codeBackgroundColor = "#F8F5EF"
+baseRadius = "8px"
+buttonRadius = "4px"
+
+[theme.sidebar]
+backgroundColor = "#F5F2EA"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"
